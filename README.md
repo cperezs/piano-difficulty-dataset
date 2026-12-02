@@ -94,10 +94,10 @@ A semicolon-delimited CSV file containing bibliographic metadata for each score:
 |---|---|
 | `dataset_file` | Relative path to the dataset file |
 | `composer` | Composer name (last, first) |
-| `work_number` | Catalogue or opus number |
-| `work_title` | Title of the work or collection |
-| `movement_number` | Movement number within the work |
-| `movement_title` | Full movement title including key and catalogue number |
+| `work_number` | Catalogue or opus number of the work or collection (empty if the composer has no catalogue) |
+| `work_title` | Title of the work or collection, in English |
+| `movement_number` | Position of the piece or movement within the work or collection |
+| `movement_title` | Title of the piece or movement, in English, with key; the piece's own catalogue number is appended when it differs from `work_number` |
 
 ### `metadata/annotations.json`
 
